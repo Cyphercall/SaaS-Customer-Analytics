@@ -205,9 +205,9 @@ Your SaaS analytics dashboard should now be available locally.
 
 ## 📊 Dashboard Preview
 
-![SaaS Customer Analytics Dashboard](Screenshots/saasscreenshot1.png)
+![SaaS Customer Analytics Dashboard](Screenshot/saasscreenshot1.png)
 
-![SaaS Customer Analytics Dashboard](Screenshots/saasscreenshot2.png)
+![SaaS Customer Analytics Dashboard](Screenshot/saasscreenshot2.png)
 
 
 ---
