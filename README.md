@@ -207,7 +207,7 @@ Your SaaS analytics dashboard should now be available locally.
 
 ![SaaS Customer Analytics Dashboard](Screenshot/saasscreenshot1.png)
 
-![SaaS Customer Analytics Dashboard](Screenshot/saasscreenshot2.png)
+![SaaS Customer Analytics Dashboard](Screenshot/saassscreenshot2.png)
 
 
 ---
@@ -237,7 +237,7 @@ This project demonstrates how data analytics can support SaaS business decisions
 | Revenue by Plan | Identifies revenue contribution by subscription plan |
 | Top Customers | Highlights customers contributing the most revenue |
 
-*Note: The included dataset is synthetic and intended for demonstration and learning. The current churn rate is calculated across the complete dataset rather than as a monthly churn rate.*
+
 
 ---
 
