@@ -175,21 +175,7 @@ pip install -r requirements.txt
 ### 5️⃣ Configure Environment Variables
 
 Create a `.env` file in the project's root directory.
-
-Copy the configuration from `.env.example`:
-
-```env
-DB_HOST=localhost
-DB_PORT=3306
-DB_USER=root
-DB_PASSWORD=your_mysql_password
-DB_NAME=saas_analytics
-FLASK_SECRET_KEY=your_random_secret
-```
-
-Replace `your_mysql_password` with your actual MySQL password.
-
-**Important:** Never upload your `.env` file or database password to GitHub.
+.
 
 ### 6️⃣ Load Dataset into MySQL
 
@@ -219,6 +205,9 @@ Your SaaS analytics dashboard should now be available locally.
 
 ## 📊 Dashboard Preview
 
+![SaaS Customer Analytics Dashboard](Screenshots/saasscreenshot1.png)
+
+![SaaS Customer Analytics Dashboard](Screenshots/saasscreenshot2.png)
 
 
 ---
