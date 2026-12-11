@@ -129,7 +129,7 @@ Follow these steps to run the project locally.
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Cyphercall/SaaS-Customer-Analytics
 ```
 
 Move into the project directory:
