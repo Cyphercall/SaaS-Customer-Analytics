@@ -207,7 +207,7 @@ Your SaaS analytics dashboard should now be available locally.
 
 ![SaaS Customer Analytics Dashboard](Screenshot/saasscreenshot1.png)
 
-![SaaS Customer Analytics Dashboard](Screenshot/saassscreenshot2.png)
+![SaaS Customer Analytics Dashboard](Screenshot/sassscreenshot2.png)
 
 
 ---
