@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SaaS Revenue Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">S</span><span>saas<span class="muted-brand">intel</span></span></div>
+    <div class="nav-label">WORKSPACE</div>
+    <a class="nav active" href="#overview">▦ &nbsp; Overview</a>
+    <a class="nav" href="#revenue">↗ &nbsp; Revenue analytics</a>
+    <a class="nav" href="#churn">◎ &nbsp; Churn analysis</a>
+    <a class="nav" href="#customers">♙ &nbsp; Customers</a>
+    <div class="sidebar-bottom"><div class="status-dot"></div> Live database connection</div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow">BUSINESS INTELLIGENCE / OVERVIEW</div><h1>Revenue intelligence</h1><p class="subtitle">Understand growth, retention and customer health.</p></div><div class="top-right"><span class="date-chip">● &nbsp; SaaS performance</span><button id="refreshBtn" class="refresh">↻ Refresh</button></div></header>
+    <div id="error" class="error hidden"></div>
+    <section id="overview" class="kpi-grid">
+      <article class="kpi"><div class="kpi-label">Monthly recurring revenue <span>↗</span></div><div id="mrr" class="kpi-value">—</div><div class="kpi-foot">Current active subscriptions</div></article>
+      <article class="kpi"><div class="kpi-label">Annual recurring revenue <span>▤</span></div><div id="arr" class="kpi-value">—</div><div class="kpi-foot">Annualised active MRR</div></article>
+      <article class="kpi"><div class="kpi-label">Total customers <span>♙</span></div><div id="customers" class="kpi-value">—</div><div class="kpi-foot"><span id="active"></span> active subscribers</div></article>
+      <article class="kpi"><div class="kpi-label">Customer churn rate <span>◎</span></div><div id="churn" class="kpi-value">—</div><div class="kpi-foot"><span id="churned"></span> churned subscriptions</div></article>
+    </section>
+    <section id="revenue" class="chart-grid">
+      <article class="panel wide"><div class="panel-head"><div><h2>Collected revenue</h2><p>Successful payments over time</p></div><span class="tag">MONTHLY</span></div><div class="chart-wrap"><canvas id="revenueChart"></canvas></div></article>
+      <article class="panel"><div class="panel-head"><div><h2>Active MRR by plan</h2><p>Subscription contribution</p></div></div><div class="chart-wrap"><canvas id="planChart"></canvas></div></article>
+    </section>
+    <section id="churn" class="chart-grid">
+      <article class="panel"><div class="panel-head"><div><h2>Churn by plan</h2><p>Share of subscriptions churned</p></div></div><div class="chart-wrap"><canvas id="churnChart"></canvas></div></article>
+      <article class="panel"><div class="panel-head"><div><h2>Monthly churn</h2><p>Churned subscriptions by end month</p></div></div><div class="chart-wrap"><canvas id="monthlyChurnChart"></canvas></div></article>
+    </section>
+    <section id="customers" class="chart-grid">
+      <article class="panel"><div class="panel-head"><div><h2>Customer segments</h2><p>Customer distribution by segment</p></div></div><div class="chart-wrap"><canvas id="segmentChart"></canvas></div></article>
+      <article class="panel"><div class="panel-head"><div><h2>Top customers</h2><p>Ranked by successful transaction value</p></div></div><div class="table-wrap"><table><thead><tr><th>Customer</th><th>Segment</th><th>Revenue</th></tr></thead><tbody id="topCustomers"></tbody></table></div></article>
+    </section>
+    <footer>SAASINTEL · CUSTOMER & REVENUE ANALYTICS <span>Demo dataset · Built with Python, SQL & OOP</span></footer>
+  </main>
+</div>
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body></html>

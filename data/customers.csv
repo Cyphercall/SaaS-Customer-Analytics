@@ -1,0 +1,501 @@
+customer_id,customer_name,email,country,signup_date,customer_segment
+1,Aarav Khan,customer1@example.com,United Kingdom,2026-02-16,SMB
+2,Vihaan Nair,customer2@example.com,India,2025-11-18,SMB
+3,Rohan Das,customer3@example.com,Germany,2025-04-04,SMB
+4,Rohan Singh,customer4@example.com,Canada,2024-05-21,Mid-Market
+5,Tara Iyer,customer5@example.com,Australia,2024-07-07,Mid-Market
+6,Kiara Iyer,customer6@example.com,United States,2024-06-22,Startup
+7,Tara Patel,customer7@example.com,United States,2026-01-04,Mid-Market
+8,Rohan Joshi,customer8@example.com,Canada,2026-06-20,Startup
+9,Kabir Singh,customer9@example.com,United States,2024-09-06,SMB
+10,Isha Patel,customer10@example.com,Australia,2025-04-07,Mid-Market
+11,Dev Iyer,customer11@example.com,Canada,2024-12-12,Enterprise
+12,Mira Kapoor,customer12@example.com,Canada,2023-12-04,Startup
+13,Vihaan Iyer,customer13@example.com,United Kingdom,2024-12-01,SMB
+14,Isha Nair,customer14@example.com,Australia,2026-01-28,Mid-Market
+15,Diya Patel,customer15@example.com,United Kingdom,2024-12-11,Startup
+16,Vihaan Rao,customer16@example.com,Germany,2025-09-18,Mid-Market
+17,Kabir Verma,customer17@example.com,Singapore,2026-06-15,Mid-Market
+18,Anaya Rao,customer18@example.com,United States,2026-04-19,Mid-Market
+19,Kabir Mehta,customer19@example.com,Singapore,2025-06-29,SMB
+20,Kiara Patel,customer20@example.com,Canada,2024-04-23,SMB
+21,Meera Singh,customer21@example.com,Singapore,2024-12-09,Mid-Market
+22,Neil Kapoor,customer22@example.com,United Kingdom,2024-06-05,Startup
+23,Rohan Rao,customer23@example.com,Germany,2026-07-21,Enterprise
+24,Tara Singh,customer24@example.com,United States,2024-09-28,SMB
+25,Diya Joshi,customer25@example.com,United States,2024-10-11,Mid-Market
+26,Kiara Sharma,customer26@example.com,Australia,2025-06-11,Startup
+27,Tara Sharma,customer27@example.com,Canada,2024-09-10,SMB
+28,Diya Nair,customer28@example.com,Singapore,2025-07-17,SMB
+29,Aditya Singh,customer29@example.com,Germany,2024-01-26,SMB
+30,Aditya Das,customer30@example.com,Australia,2024-12-06,SMB
+31,Aditya Singh,customer31@example.com,Germany,2024-03-18,SMB
+32,Dev Nair,customer32@example.com,United States,2024-05-26,Mid-Market
+33,Tara Patel,customer33@example.com,Canada,2024-03-04,Startup
+34,Neil Das,customer34@example.com,Canada,2025-09-12,Mid-Market
+35,Rohan Das,customer35@example.com,Germany,2024-11-19,SMB
+36,Dev Das,customer36@example.com,United Kingdom,2025-06-03,Enterprise
+37,Aarav Singh,customer37@example.com,India,2024-10-17,Mid-Market
+38,Aarav Singh,customer38@example.com,Singapore,2026-05-17,Mid-Market
+39,Kiara Joshi,customer39@example.com,United States,2024-02-24,Startup
+40,Sara Nair,customer40@example.com,Singapore,2025-09-06,Enterprise
+41,Mira Mehta,customer41@example.com,Germany,2024-10-10,Startup
+42,Tara Khan,customer42@example.com,India,2024-12-17,Mid-Market
+43,Anaya Verma,customer43@example.com,United Kingdom,2025-01-18,Startup
+44,Neil Khan,customer44@example.com,United Kingdom,2025-12-12,Enterprise
+45,Kiara Sharma,customer45@example.com,India,2025-01-09,Startup
+46,Kabir Das,customer46@example.com,Australia,2024-03-11,SMB
+47,Kiara Rao,customer47@example.com,United States,2025-04-09,SMB
+48,Meera Joshi,customer48@example.com,Singapore,2024-02-08,SMB
+49,Diya Iyer,customer49@example.com,Singapore,2024-08-08,SMB
+50,Dev Verma,customer50@example.com,Australia,2026-06-11,Mid-Market
+51,Kiara Sharma,customer51@example.com,United Kingdom,2026-05-14,Mid-Market
+52,Kabir Khan,customer52@example.com,United States,2024-07-20,Startup
+53,Neil Khan,customer53@example.com,Canada,2024-08-13,Mid-Market
+54,Sara Mehta,customer54@example.com,United Kingdom,2024-09-27,Mid-Market
+55,Kiara Joshi,customer55@example.com,Canada,2026-06-01,SMB
+56,Diya Mehta,customer56@example.com,Germany,2025-05-22,Startup
+57,Sara Verma,customer57@example.com,Australia,2026-04-28,SMB
+58,Neil Sharma,customer58@example.com,Germany,2024-07-12,SMB
+59,Tara Mehta,customer59@example.com,United States,2026-04-28,Enterprise
+60,Vihaan Iyer,customer60@example.com,United Kingdom,2024-12-15,SMB
+61,Meera Rao,customer61@example.com,Germany,2026-04-11,Enterprise
+62,Meera Khan,customer62@example.com,United States,2026-04-10,SMB
+63,Anaya Nair,customer63@example.com,Australia,2025-10-10,Mid-Market
+64,Meera Nair,customer64@example.com,United Kingdom,2024-07-21,Startup
+65,Arjun Kapoor,customer65@example.com,Singapore,2026-02-11,Startup
+66,Anaya Das,customer66@example.com,United States,2024-05-09,Enterprise
+67,Neil Kapoor,customer67@example.com,Australia,2025-03-01,SMB
+68,Meera Singh,customer68@example.com,Germany,2024-10-29,SMB
+69,Rohan Kapoor,customer69@example.com,Australia,2025-12-14,SMB
+70,Sara Rao,customer70@example.com,Australia,2026-08-09,Mid-Market
+71,Tara Nair,customer71@example.com,United States,2026-09-08,Mid-Market
+72,Vihaan Sharma,customer72@example.com,India,2025-04-14,Startup
+73,Tara Kapoor,customer73@example.com,Australia,2023-12-21,Enterprise
+74,Dev Nair,customer74@example.com,Australia,2025-05-24,Startup
+75,Isha Singh,customer75@example.com,Germany,2026-05-02,Startup
+76,Meera Kapoor,customer76@example.com,United Kingdom,2024-06-22,Startup
+77,Aditya Joshi,customer77@example.com,Canada,2026-08-03,SMB
+78,Kiara Kapoor,customer78@example.com,Singapore,2024-09-27,Mid-Market
+79,Vihaan Verma,customer79@example.com,United Kingdom,2024-11-22,Enterprise
+80,Kabir Nair,customer80@example.com,Germany,2023-12-21,SMB
+81,Meera Khan,customer81@example.com,India,2025-04-25,SMB
+82,Sara Mehta,customer82@example.com,United States,2025-04-07,SMB
+83,Diya Kapoor,customer83@example.com,India,2024-06-07,Startup
+84,Arjun Singh,customer84@example.com,Germany,2024-06-13,Mid-Market
+85,Aditya Joshi,customer85@example.com,India,2024-02-25,Enterprise
+86,Vihaan Verma,customer86@example.com,Australia,2025-01-29,Enterprise
+87,Dev Patel,customer87@example.com,Canada,2025-02-07,SMB
+88,Aarav Nair,customer88@example.com,Singapore,2024-08-29,Startup
+89,Mira Joshi,customer89@example.com,United States,2024-11-10,SMB
+90,Vihaan Das,customer90@example.com,United States,2023-12-18,Enterprise
+91,Tara Das,customer91@example.com,India,2024-08-16,Startup
+92,Aarav Patel,customer92@example.com,Canada,2023-12-19,Mid-Market
+93,Anaya Khan,customer93@example.com,Singapore,2025-10-05,SMB
+94,Anaya Kapoor,customer94@example.com,Australia,2026-01-04,Enterprise
+95,Isha Khan,customer95@example.com,Singapore,2025-12-07,SMB
+96,Diya Joshi,customer96@example.com,Germany,2024-04-08,Enterprise
+97,Isha Joshi,customer97@example.com,United Kingdom,2025-05-21,Mid-Market
+98,Isha Patel,customer98@example.com,India,2024-11-22,SMB
+99,Tara Kapoor,customer99@example.com,India,2026-05-07,SMB
+100,Meera Sharma,customer100@example.com,India,2025-12-17,Mid-Market
+101,Vihaan Khan,customer101@example.com,Australia,2026-03-15,Mid-Market
+102,Arjun Nair,customer102@example.com,United States,2024-04-22,Enterprise
+103,Vihaan Kapoor,customer103@example.com,Singapore,2026-07-07,Mid-Market
+104,Tara Das,customer104@example.com,Germany,2024-08-18,Startup
+105,Anaya Rao,customer105@example.com,Singapore,2024-01-20,Mid-Market
+106,Neil Singh,customer106@example.com,United Kingdom,2025-08-08,SMB
+107,Anaya Singh,customer107@example.com,Germany,2026-06-18,SMB
+108,Kiara Iyer,customer108@example.com,India,2025-10-09,SMB
+109,Dev Singh,customer109@example.com,Australia,2025-08-30,SMB
+110,Dev Singh,customer110@example.com,Australia,2025-05-08,Mid-Market
+111,Diya Rao,customer111@example.com,Singapore,2025-08-05,SMB
+112,Meera Khan,customer112@example.com,Australia,2024-03-10,Mid-Market
+113,Anaya Mehta,customer113@example.com,United Kingdom,2025-08-21,SMB
+114,Arjun Khan,customer114@example.com,Germany,2025-06-09,Enterprise
+115,Arjun Das,customer115@example.com,United States,2026-03-04,SMB
+116,Mira Kapoor,customer116@example.com,Germany,2024-03-11,Mid-Market
+117,Dev Khan,customer117@example.com,India,2026-01-19,SMB
+118,Aditya Iyer,customer118@example.com,United States,2025-05-11,Enterprise
+119,Isha Sharma,customer119@example.com,United Kingdom,2024-11-08,Mid-Market
+120,Kiara Kapoor,customer120@example.com,United States,2025-09-09,Mid-Market
+121,Tara Khan,customer121@example.com,India,2024-06-03,Startup
+122,Aarav Mehta,customer122@example.com,United States,2025-01-22,SMB
+123,Isha Nair,customer123@example.com,Australia,2025-01-16,Mid-Market
+124,Diya Patel,customer124@example.com,United Kingdom,2025-05-16,Enterprise
+125,Aarav Nair,customer125@example.com,Germany,2025-02-20,Startup
+126,Arjun Verma,customer126@example.com,India,2026-07-05,SMB
+127,Diya Singh,customer127@example.com,Australia,2024-08-02,Startup
+128,Mira Verma,customer128@example.com,Germany,2025-12-30,Startup
+129,Diya Das,customer129@example.com,United States,2025-04-04,SMB
+130,Meera Iyer,customer130@example.com,Canada,2026-07-16,Startup
+131,Dev Verma,customer131@example.com,Canada,2025-02-24,SMB
+132,Anaya Verma,customer132@example.com,United States,2025-11-29,Enterprise
+133,Vihaan Sharma,customer133@example.com,United States,2025-03-12,SMB
+134,Anaya Verma,customer134@example.com,Germany,2024-06-01,SMB
+135,Mira Singh,customer135@example.com,India,2025-08-04,SMB
+136,Sara Das,customer136@example.com,Germany,2026-06-10,Enterprise
+137,Sara Khan,customer137@example.com,Singapore,2026-02-05,SMB
+138,Kiara Kapoor,customer138@example.com,United States,2026-08-12,SMB
+139,Aarav Mehta,customer139@example.com,India,2026-02-07,Enterprise
+140,Vihaan Kapoor,customer140@example.com,United Kingdom,2026-03-07,Mid-Market
+141,Sara Nair,customer141@example.com,Singapore,2024-10-04,SMB
+142,Neil Iyer,customer142@example.com,Canada,2024-11-25,SMB
+143,Neil Iyer,customer143@example.com,Germany,2024-08-17,Enterprise
+144,Kabir Sharma,customer144@example.com,India,2026-01-18,Mid-Market
+145,Tara Sharma,customer145@example.com,India,2024-06-13,Mid-Market
+146,Kabir Joshi,customer146@example.com,Canada,2025-10-10,Mid-Market
+147,Aditya Joshi,customer147@example.com,Germany,2025-06-11,Mid-Market
+148,Meera Kapoor,customer148@example.com,India,2024-06-12,Enterprise
+149,Arjun Iyer,customer149@example.com,India,2026-05-11,Startup
+150,Kiara Singh,customer150@example.com,Canada,2024-01-02,Startup
+151,Isha Rao,customer151@example.com,Germany,2024-02-10,Mid-Market
+152,Neil Patel,customer152@example.com,Germany,2024-07-01,Mid-Market
+153,Diya Iyer,customer153@example.com,Singapore,2023-11-28,Mid-Market
+154,Arjun Nair,customer154@example.com,Australia,2024-04-25,Startup
+155,Mira Rao,customer155@example.com,Germany,2024-12-04,Enterprise
+156,Arjun Sharma,customer156@example.com,Germany,2024-02-28,Mid-Market
+157,Tara Sharma,customer157@example.com,India,2026-06-12,Mid-Market
+158,Diya Nair,customer158@example.com,United Kingdom,2025-07-30,Startup
+159,Kabir Iyer,customer159@example.com,United Kingdom,2024-06-01,Mid-Market
+160,Kiara Verma,customer160@example.com,Canada,2024-06-26,Startup
+161,Vihaan Khan,customer161@example.com,Canada,2026-04-06,Enterprise
+162,Aarav Singh,customer162@example.com,Germany,2026-04-04,Startup
+163,Sara Joshi,customer163@example.com,Singapore,2025-04-13,Mid-Market
+164,Anaya Kapoor,customer164@example.com,United Kingdom,2026-03-23,Startup
+165,Meera Singh,customer165@example.com,Canada,2025-09-12,Startup
+166,Kiara Patel,customer166@example.com,United Kingdom,2026-06-03,SMB
+167,Diya Kapoor,customer167@example.com,Australia,2023-12-12,SMB
+168,Meera Rao,customer168@example.com,Singapore,2024-06-27,Mid-Market
+169,Anaya Iyer,customer169@example.com,Canada,2025-01-20,SMB
+170,Mira Mehta,customer170@example.com,India,2024-05-20,Enterprise
+171,Arjun Joshi,customer171@example.com,Australia,2024-02-18,Startup
+172,Kiara Patel,customer172@example.com,United States,2025-05-05,Mid-Market
+173,Aditya Mehta,customer173@example.com,Germany,2025-05-02,Startup
+174,Mira Sharma,customer174@example.com,United Kingdom,2024-12-22,Startup
+175,Tara Verma,customer175@example.com,Canada,2024-06-06,Startup
+176,Aditya Khan,customer176@example.com,Canada,2025-07-25,Enterprise
+177,Kiara Mehta,customer177@example.com,Germany,2026-01-14,Mid-Market
+178,Kiara Iyer,customer178@example.com,Canada,2024-10-02,SMB
+179,Aarav Kapoor,customer179@example.com,Singapore,2025-07-25,Mid-Market
+180,Isha Khan,customer180@example.com,India,2024-12-10,Mid-Market
+181,Sara Iyer,customer181@example.com,Canada,2026-04-14,SMB
+182,Mira Patel,customer182@example.com,Canada,2024-05-15,Enterprise
+183,Mira Joshi,customer183@example.com,Singapore,2025-05-25,Enterprise
+184,Mira Das,customer184@example.com,United Kingdom,2026-08-25,Mid-Market
+185,Vihaan Iyer,customer185@example.com,United Kingdom,2025-02-20,Mid-Market
+186,Mira Patel,customer186@example.com,Australia,2024-11-10,SMB
+187,Anaya Patel,customer187@example.com,United Kingdom,2023-12-03,Mid-Market
+188,Sara Rao,customer188@example.com,India,2026-01-17,Mid-Market
+189,Diya Khan,customer189@example.com,Australia,2024-11-07,Mid-Market
+190,Vihaan Iyer,customer190@example.com,Canada,2026-02-03,SMB
+191,Aarav Patel,customer191@example.com,Australia,2024-01-05,SMB
+192,Aditya Mehta,customer192@example.com,India,2024-12-22,SMB
+193,Vihaan Verma,customer193@example.com,United Kingdom,2023-12-13,Mid-Market
+194,Tara Singh,customer194@example.com,Singapore,2026-01-23,Mid-Market
+195,Aarav Rao,customer195@example.com,Singapore,2025-07-31,Mid-Market
+196,Mira Singh,customer196@example.com,United Kingdom,2024-12-10,SMB
+197,Isha Singh,customer197@example.com,United Kingdom,2026-05-31,Startup
+198,Mira Das,customer198@example.com,Australia,2024-02-25,SMB
+199,Kiara Rao,customer199@example.com,India,2026-07-08,Mid-Market
+200,Tara Sharma,customer200@example.com,Australia,2026-05-04,SMB
+201,Kabir Singh,customer201@example.com,Germany,2026-08-21,Enterprise
+202,Kabir Rao,customer202@example.com,United States,2025-12-11,Mid-Market
+203,Kiara Kapoor,customer203@example.com,Canada,2024-08-27,SMB
+204,Neil Rao,customer204@example.com,Germany,2025-08-18,SMB
+205,Rohan Nair,customer205@example.com,Singapore,2024-11-04,SMB
+206,Anaya Rao,customer206@example.com,India,2026-08-09,Startup
+207,Kabir Kapoor,customer207@example.com,Canada,2026-02-18,Mid-Market
+208,Kabir Iyer,customer208@example.com,India,2026-09-17,Startup
+209,Tara Khan,customer209@example.com,Singapore,2024-03-12,Enterprise
+210,Aarav Das,customer210@example.com,India,2025-10-18,SMB
+211,Rohan Sharma,customer211@example.com,Canada,2025-08-19,SMB
+212,Rohan Rao,customer212@example.com,Canada,2026-07-05,SMB
+213,Neil Verma,customer213@example.com,Germany,2026-01-03,Enterprise
+214,Vihaan Joshi,customer214@example.com,India,2024-08-24,SMB
+215,Rohan Nair,customer215@example.com,Canada,2024-01-21,Mid-Market
+216,Arjun Das,customer216@example.com,Canada,2025-12-04,Startup
+217,Meera Joshi,customer217@example.com,Australia,2026-04-03,Enterprise
+218,Vihaan Iyer,customer218@example.com,United States,2025-12-31,Mid-Market
+219,Arjun Sharma,customer219@example.com,Germany,2026-05-30,Mid-Market
+220,Aditya Singh,customer220@example.com,Australia,2024-09-23,SMB
+221,Rohan Mehta,customer221@example.com,Singapore,2023-12-18,Enterprise
+222,Meera Singh,customer222@example.com,India,2025-07-05,Mid-Market
+223,Kiara Khan,customer223@example.com,Canada,2025-10-01,SMB
+224,Vihaan Rao,customer224@example.com,Singapore,2025-12-10,Enterprise
+225,Sara Khan,customer225@example.com,Australia,2024-01-06,Startup
+226,Meera Kapoor,customer226@example.com,United Kingdom,2026-04-12,Mid-Market
+227,Isha Rao,customer227@example.com,India,2026-03-14,SMB
+228,Vihaan Khan,customer228@example.com,United Kingdom,2025-03-30,Mid-Market
+229,Anaya Nair,customer229@example.com,Singapore,2026-06-26,Mid-Market
+230,Isha Khan,customer230@example.com,Germany,2025-04-03,Startup
+231,Aditya Sharma,customer231@example.com,Australia,2026-01-20,SMB
+232,Anaya Nair,customer232@example.com,India,2024-08-17,SMB
+233,Meera Rao,customer233@example.com,United Kingdom,2025-08-22,SMB
+234,Sara Mehta,customer234@example.com,Canada,2024-01-23,SMB
+235,Arjun Rao,customer235@example.com,United States,2026-07-16,Mid-Market
+236,Tara Mehta,customer236@example.com,United Kingdom,2025-03-30,Enterprise
+237,Mira Verma,customer237@example.com,United Kingdom,2026-03-10,Startup
+238,Sara Khan,customer238@example.com,Canada,2024-10-30,Startup
+239,Rohan Iyer,customer239@example.com,Canada,2024-04-22,Mid-Market
+240,Sara Nair,customer240@example.com,India,2024-06-18,Mid-Market
+241,Dev Rao,customer241@example.com,United Kingdom,2025-08-06,SMB
+242,Sara Sharma,customer242@example.com,United Kingdom,2025-09-28,SMB
+243,Neil Khan,customer243@example.com,India,2026-02-27,SMB
+244,Aditya Verma,customer244@example.com,United Kingdom,2024-05-11,Enterprise
+245,Kabir Joshi,customer245@example.com,United States,2024-11-19,Mid-Market
+246,Kabir Nair,customer246@example.com,United States,2026-08-02,SMB
+247,Dev Joshi,customer247@example.com,Germany,2024-11-11,SMB
+248,Vihaan Das,customer248@example.com,India,2026-05-22,Enterprise
+249,Aditya Khan,customer249@example.com,United Kingdom,2024-12-27,Startup
+250,Kabir Mehta,customer250@example.com,Australia,2026-09-02,Startup
+251,Dev Mehta,customer251@example.com,Canada,2025-10-01,Startup
+252,Aditya Verma,customer252@example.com,Australia,2025-02-14,Mid-Market
+253,Arjun Singh,customer253@example.com,India,2026-05-14,SMB
+254,Mira Nair,customer254@example.com,Germany,2025-11-07,Mid-Market
+255,Meera Sharma,customer255@example.com,United States,2024-03-26,Enterprise
+256,Meera Nair,customer256@example.com,Singapore,2024-02-14,Startup
+257,Dev Joshi,customer257@example.com,Germany,2026-01-08,Enterprise
+258,Tara Rao,customer258@example.com,Canada,2023-12-25,SMB
+259,Aarav Kapoor,customer259@example.com,India,2025-09-03,Mid-Market
+260,Anaya Rao,customer260@example.com,Germany,2025-01-02,Mid-Market
+261,Arjun Khan,customer261@example.com,Australia,2026-03-06,Startup
+262,Isha Kapoor,customer262@example.com,Australia,2024-06-30,SMB
+263,Dev Joshi,customer263@example.com,India,2024-06-08,Mid-Market
+264,Kiara Joshi,customer264@example.com,Australia,2026-08-05,Mid-Market
+265,Diya Patel,customer265@example.com,United States,2026-06-22,SMB
+266,Kiara Rao,customer266@example.com,United States,2025-04-01,Enterprise
+267,Meera Patel,customer267@example.com,United Kingdom,2025-12-06,Startup
+268,Diya Das,customer268@example.com,Germany,2026-07-31,Enterprise
+269,Arjun Joshi,customer269@example.com,United Kingdom,2025-10-09,Startup
+270,Meera Sharma,customer270@example.com,Canada,2025-03-02,SMB
+271,Anaya Singh,customer271@example.com,Singapore,2024-03-02,Startup
+272,Rohan Sharma,customer272@example.com,United States,2026-02-10,Mid-Market
+273,Kabir Khan,customer273@example.com,Germany,2025-09-19,SMB
+274,Tara Verma,customer274@example.com,Canada,2026-07-07,Startup
+275,Dev Khan,customer275@example.com,Singapore,2024-11-07,Enterprise
+276,Anaya Nair,customer276@example.com,India,2026-08-03,Enterprise
+277,Rohan Das,customer277@example.com,India,2025-09-04,Mid-Market
+278,Vihaan Rao,customer278@example.com,Australia,2023-12-21,Startup
+279,Isha Iyer,customer279@example.com,Australia,2026-03-03,SMB
+280,Kabir Patel,customer280@example.com,Canada,2024-05-11,SMB
+281,Sara Khan,customer281@example.com,Australia,2025-06-17,SMB
+282,Kiara Sharma,customer282@example.com,Singapore,2024-08-07,Mid-Market
+283,Aarav Patel,customer283@example.com,United Kingdom,2025-05-07,Mid-Market
+284,Arjun Sharma,customer284@example.com,Germany,2025-04-20,Startup
+285,Isha Joshi,customer285@example.com,Germany,2024-08-18,SMB
+286,Kiara Joshi,customer286@example.com,Australia,2026-06-19,Mid-Market
+287,Tara Patel,customer287@example.com,United Kingdom,2024-06-15,Mid-Market
+288,Dev Singh,customer288@example.com,Germany,2024-10-06,Mid-Market
+289,Arjun Verma,customer289@example.com,India,2025-06-15,SMB
+290,Sara Das,customer290@example.com,Canada,2025-08-12,Enterprise
+291,Aarav Rao,customer291@example.com,United States,2026-07-22,Mid-Market
+292,Aarav Singh,customer292@example.com,India,2025-07-21,Mid-Market
+293,Neil Joshi,customer293@example.com,India,2024-02-24,SMB
+294,Meera Kapoor,customer294@example.com,Canada,2026-08-22,Enterprise
+295,Rohan Patel,customer295@example.com,India,2025-03-29,Mid-Market
+296,Arjun Iyer,customer296@example.com,United Kingdom,2024-06-22,Startup
+297,Aditya Verma,customer297@example.com,Singapore,2026-04-27,SMB
+298,Anaya Verma,customer298@example.com,United Kingdom,2024-09-01,Mid-Market
+299,Neil Das,customer299@example.com,Singapore,2024-08-09,Startup
+300,Aditya Nair,customer300@example.com,United States,2025-09-06,Startup
+301,Isha Nair,customer301@example.com,India,2026-03-04,Mid-Market
+302,Tara Kapoor,customer302@example.com,India,2025-10-21,Startup
+303,Anaya Nair,customer303@example.com,Australia,2026-04-09,Mid-Market
+304,Kabir Das,customer304@example.com,United Kingdom,2025-03-10,Mid-Market
+305,Dev Das,customer305@example.com,United Kingdom,2025-12-20,Mid-Market
+306,Neil Iyer,customer306@example.com,Germany,2024-08-29,Mid-Market
+307,Aditya Verma,customer307@example.com,United Kingdom,2026-03-20,Enterprise
+308,Rohan Joshi,customer308@example.com,United States,2024-07-09,SMB
+309,Dev Singh,customer309@example.com,India,2025-08-24,Mid-Market
+310,Dev Sharma,customer310@example.com,India,2025-05-21,SMB
+311,Sara Mehta,customer311@example.com,India,2025-09-26,Mid-Market
+312,Anaya Joshi,customer312@example.com,Canada,2025-07-28,SMB
+313,Anaya Khan,customer313@example.com,Canada,2025-10-02,Mid-Market
+314,Mira Singh,customer314@example.com,Canada,2024-08-08,SMB
+315,Neil Verma,customer315@example.com,United Kingdom,2025-08-19,SMB
+316,Kiara Khan,customer316@example.com,India,2024-04-17,SMB
+317,Kabir Das,customer317@example.com,India,2025-01-20,SMB
+318,Isha Iyer,customer318@example.com,Australia,2026-04-23,Mid-Market
+319,Kiara Iyer,customer319@example.com,India,2025-05-21,Mid-Market
+320,Sara Joshi,customer320@example.com,Canada,2023-12-07,SMB
+321,Sara Nair,customer321@example.com,India,2025-04-26,SMB
+322,Sara Das,customer322@example.com,United States,2025-11-28,Mid-Market
+323,Arjun Das,customer323@example.com,Germany,2025-04-20,Startup
+324,Rohan Verma,customer324@example.com,Germany,2024-11-25,Mid-Market
+325,Aarav Iyer,customer325@example.com,Singapore,2024-08-25,Enterprise
+326,Rohan Kapoor,customer326@example.com,United Kingdom,2025-07-29,Mid-Market
+327,Isha Verma,customer327@example.com,Singapore,2024-12-09,SMB
+328,Meera Iyer,customer328@example.com,Canada,2026-05-20,Startup
+329,Kabir Rao,customer329@example.com,Australia,2025-08-27,SMB
+330,Anaya Singh,customer330@example.com,United Kingdom,2025-06-02,SMB
+331,Mira Joshi,customer331@example.com,India,2024-09-14,Startup
+332,Sara Sharma,customer332@example.com,India,2025-12-28,SMB
+333,Vihaan Iyer,customer333@example.com,United States,2025-11-26,Enterprise
+334,Sara Rao,customer334@example.com,Australia,2024-01-09,SMB
+335,Vihaan Das,customer335@example.com,United States,2026-08-11,SMB
+336,Neil Iyer,customer336@example.com,Germany,2026-06-27,Startup
+337,Vihaan Mehta,customer337@example.com,Singapore,2024-08-10,Enterprise
+338,Dev Singh,customer338@example.com,Australia,2024-01-17,Mid-Market
+339,Aditya Rao,customer339@example.com,Germany,2026-01-02,Mid-Market
+340,Anaya Sharma,customer340@example.com,Germany,2025-09-30,Startup
+341,Tara Joshi,customer341@example.com,Germany,2025-06-25,SMB
+342,Aarav Das,customer342@example.com,India,2024-04-04,Startup
+343,Isha Rao,customer343@example.com,India,2026-06-12,SMB
+344,Tara Joshi,customer344@example.com,Germany,2025-10-02,SMB
+345,Mira Joshi,customer345@example.com,Australia,2025-04-22,Enterprise
+346,Vihaan Patel,customer346@example.com,Australia,2024-07-16,Startup
+347,Tara Sharma,customer347@example.com,United States,2024-12-13,Startup
+348,Mira Singh,customer348@example.com,Canada,2024-06-23,Enterprise
+349,Meera Patel,customer349@example.com,India,2026-07-22,SMB
+350,Kiara Nair,customer350@example.com,Germany,2024-04-01,SMB
+351,Meera Joshi,customer351@example.com,United States,2025-05-10,Startup
+352,Rohan Verma,customer352@example.com,United States,2024-09-05,Mid-Market
+353,Neil Sharma,customer353@example.com,United Kingdom,2024-04-29,Enterprise
+354,Isha Khan,customer354@example.com,United States,2026-01-26,SMB
+355,Rohan Verma,customer355@example.com,United States,2026-09-20,SMB
+356,Aditya Joshi,customer356@example.com,Singapore,2025-11-04,Mid-Market
+357,Rohan Das,customer357@example.com,United Kingdom,2024-09-22,Enterprise
+358,Mira Singh,customer358@example.com,Singapore,2023-12-15,SMB
+359,Arjun Khan,customer359@example.com,United States,2025-09-02,Mid-Market
+360,Sara Sharma,customer360@example.com,India,2025-12-11,Enterprise
+361,Aarav Joshi,customer361@example.com,Canada,2024-08-25,Mid-Market
+362,Aarav Kapoor,customer362@example.com,Singapore,2024-07-14,SMB
+363,Vihaan Kapoor,customer363@example.com,India,2025-05-04,SMB
+364,Sara Sharma,customer364@example.com,India,2026-08-18,SMB
+365,Isha Joshi,customer365@example.com,India,2026-09-05,Startup
+366,Isha Das,customer366@example.com,Singapore,2026-09-29,Startup
+367,Kiara Kapoor,customer367@example.com,United States,2024-03-12,Mid-Market
+368,Diya Das,customer368@example.com,United Kingdom,2024-07-20,Enterprise
+369,Kiara Sharma,customer369@example.com,Canada,2024-10-14,SMB
+370,Aditya Khan,customer370@example.com,Singapore,2026-09-21,Enterprise
+371,Dev Iyer,customer371@example.com,United Kingdom,2026-08-15,Enterprise
+372,Tara Iyer,customer372@example.com,Canada,2025-04-12,Mid-Market
+373,Meera Kapoor,customer373@example.com,India,2024-06-08,SMB
+374,Anaya Rao,customer374@example.com,Australia,2024-06-22,Mid-Market
+375,Sara Rao,customer375@example.com,Germany,2025-12-21,Enterprise
+376,Aditya Kapoor,customer376@example.com,Canada,2026-01-21,SMB
+377,Meera Kapoor,customer377@example.com,Australia,2025-03-13,SMB
+378,Diya Joshi,customer378@example.com,United Kingdom,2026-09-26,Mid-Market
+379,Aditya Sharma,customer379@example.com,Australia,2024-08-06,Enterprise
+380,Tara Sharma,customer380@example.com,Singapore,2024-08-12,SMB
+381,Mira Verma,customer381@example.com,United States,2024-02-12,SMB
+382,Vihaan Patel,customer382@example.com,Australia,2026-07-20,Startup
+383,Sara Singh,customer383@example.com,United States,2025-12-20,SMB
+384,Rohan Nair,customer384@example.com,United Kingdom,2024-01-25,SMB
+385,Tara Das,customer385@example.com,United Kingdom,2024-03-04,SMB
+386,Diya Rao,customer386@example.com,Singapore,2025-03-10,SMB
+387,Kiara Iyer,customer387@example.com,Canada,2025-06-07,Mid-Market
+388,Isha Das,customer388@example.com,India,2026-04-17,Startup
+389,Sara Sharma,customer389@example.com,Canada,2025-07-01,Startup
+390,Vihaan Iyer,customer390@example.com,Germany,2025-01-21,SMB
+391,Vihaan Rao,customer391@example.com,United States,2023-12-11,SMB
+392,Neil Verma,customer392@example.com,Australia,2024-07-28,Enterprise
+393,Rohan Mehta,customer393@example.com,United States,2025-05-30,SMB
+394,Kiara Das,customer394@example.com,Germany,2025-09-08,Enterprise
+395,Meera Das,customer395@example.com,Singapore,2024-11-04,SMB
+396,Sara Patel,customer396@example.com,Canada,2025-02-01,Enterprise
+397,Rohan Nair,customer397@example.com,United States,2025-05-13,SMB
+398,Aarav Patel,customer398@example.com,Canada,2023-12-18,Mid-Market
+399,Dev Rao,customer399@example.com,Germany,2025-06-30,Startup
+400,Kiara Kapoor,customer400@example.com,India,2025-09-23,SMB
+401,Rohan Patel,customer401@example.com,Australia,2026-08-30,Startup
+402,Neil Rao,customer402@example.com,Australia,2026-03-25,SMB
+403,Aarav Singh,customer403@example.com,Germany,2025-03-13,SMB
+404,Vihaan Patel,customer404@example.com,United States,2025-11-14,Mid-Market
+405,Rohan Das,customer405@example.com,India,2024-02-23,Enterprise
+406,Meera Iyer,customer406@example.com,Singapore,2024-01-22,Startup
+407,Tara Sharma,customer407@example.com,Singapore,2024-03-04,Mid-Market
+408,Aditya Rao,customer408@example.com,Germany,2025-09-15,Enterprise
+409,Diya Khan,customer409@example.com,India,2026-08-17,Mid-Market
+410,Sara Joshi,customer410@example.com,Germany,2026-07-18,SMB
+411,Meera Patel,customer411@example.com,India,2025-12-17,Enterprise
+412,Dev Kapoor,customer412@example.com,Singapore,2026-03-21,Mid-Market
+413,Meera Khan,customer413@example.com,Canada,2025-03-01,Startup
+414,Tara Joshi,customer414@example.com,India,2026-07-07,Enterprise
+415,Isha Kapoor,customer415@example.com,United States,2025-09-02,Mid-Market
+416,Vihaan Mehta,customer416@example.com,United Kingdom,2025-10-08,Mid-Market
+417,Vihaan Rao,customer417@example.com,Germany,2026-06-30,Mid-Market
+418,Mira Das,customer418@example.com,Australia,2024-06-29,Startup
+419,Neil Joshi,customer419@example.com,Germany,2025-07-08,Mid-Market
+420,Mira Patel,customer420@example.com,Germany,2024-01-20,Startup
+421,Isha Khan,customer421@example.com,Canada,2025-11-04,Startup
+422,Neil Nair,customer422@example.com,Germany,2026-01-04,Startup
+423,Dev Patel,customer423@example.com,Germany,2025-07-13,Mid-Market
+424,Diya Iyer,customer424@example.com,United States,2026-06-16,Enterprise
+425,Meera Joshi,customer425@example.com,United States,2025-09-24,SMB
+426,Dev Iyer,customer426@example.com,Germany,2026-02-01,SMB
+427,Dev Patel,customer427@example.com,Germany,2024-11-15,SMB
+428,Dev Sharma,customer428@example.com,Germany,2023-11-28,Enterprise
+429,Anaya Joshi,customer429@example.com,United States,2025-02-07,Mid-Market
+430,Aarav Das,customer430@example.com,United Kingdom,2024-12-07,Enterprise
+431,Meera Mehta,customer431@example.com,Singapore,2025-11-30,Enterprise
+432,Aditya Verma,customer432@example.com,United States,2024-10-19,Startup
+433,Neil Nair,customer433@example.com,India,2026-02-07,SMB
+434,Kabir Iyer,customer434@example.com,Singapore,2024-01-02,Enterprise
+435,Aditya Joshi,customer435@example.com,Australia,2024-03-18,SMB
+436,Dev Das,customer436@example.com,Singapore,2025-09-28,Startup
+437,Kabir Das,customer437@example.com,Australia,2024-12-02,Startup
+438,Anaya Rao,customer438@example.com,Germany,2024-10-01,Mid-Market
+439,Mira Iyer,customer439@example.com,Singapore,2024-03-04,Enterprise
+440,Tara Verma,customer440@example.com,Singapore,2025-07-20,Enterprise
+441,Mira Das,customer441@example.com,India,2024-05-02,Mid-Market
+442,Aarav Kapoor,customer442@example.com,India,2026-07-07,Startup
+443,Vihaan Sharma,customer443@example.com,India,2026-02-11,Mid-Market
+444,Mira Verma,customer444@example.com,India,2024-07-18,Mid-Market
+445,Mira Singh,customer445@example.com,Australia,2026-01-29,Mid-Market
+446,Aarav Patel,customer446@example.com,Germany,2024-04-02,Startup
+447,Aarav Mehta,customer447@example.com,Australia,2026-05-29,SMB
+448,Anaya Das,customer448@example.com,Germany,2025-03-28,Mid-Market
+449,Aditya Singh,customer449@example.com,Australia,2025-03-02,SMB
+450,Diya Nair,customer450@example.com,Germany,2026-02-13,Enterprise
+451,Sara Iyer,customer451@example.com,United States,2025-03-11,SMB
+452,Aditya Khan,customer452@example.com,Australia,2025-05-11,Mid-Market
+453,Arjun Nair,customer453@example.com,United Kingdom,2026-03-12,Mid-Market
+454,Neil Singh,customer454@example.com,Singapore,2025-01-04,Mid-Market
+455,Neil Das,customer455@example.com,India,2025-12-31,Mid-Market
+456,Dev Sharma,customer456@example.com,Singapore,2024-09-29,SMB
+457,Kabir Rao,customer457@example.com,United States,2026-02-16,Startup
+458,Anaya Patel,customer458@example.com,Canada,2024-08-16,Mid-Market
+459,Diya Nair,customer459@example.com,Germany,2024-08-02,Mid-Market
+460,Kabir Khan,customer460@example.com,Australia,2024-05-14,SMB
+461,Aditya Patel,customer461@example.com,India,2024-01-22,Mid-Market
+462,Kiara Sharma,customer462@example.com,Australia,2025-03-31,Mid-Market
+463,Mira Khan,customer463@example.com,Singapore,2026-01-04,Startup
+464,Kiara Mehta,customer464@example.com,Canada,2025-12-24,Mid-Market
+465,Sara Nair,customer465@example.com,Canada,2024-10-23,Startup
+466,Tara Kapoor,customer466@example.com,Germany,2026-06-04,Enterprise
+467,Diya Iyer,customer467@example.com,India,2024-09-20,Startup
+468,Sara Kapoor,customer468@example.com,Germany,2026-04-08,SMB
+469,Rohan Sharma,customer469@example.com,United Kingdom,2025-07-23,SMB
+470,Aditya Joshi,customer470@example.com,Singapore,2025-06-23,SMB
+471,Neil Nair,customer471@example.com,India,2026-07-25,SMB
+472,Kabir Nair,customer472@example.com,Singapore,2026-08-24,SMB
+473,Arjun Khan,customer473@example.com,India,2024-12-26,Enterprise
+474,Isha Sharma,customer474@example.com,Canada,2026-05-21,SMB
+475,Sara Joshi,customer475@example.com,Australia,2026-05-08,Startup
+476,Aarav Joshi,customer476@example.com,India,2024-01-09,Mid-Market
+477,Neil Nair,customer477@example.com,India,2025-11-15,SMB
+478,Diya Rao,customer478@example.com,United Kingdom,2025-11-30,SMB
+479,Neil Das,customer479@example.com,Singapore,2024-03-23,SMB
+480,Aditya Kapoor,customer480@example.com,Australia,2026-03-24,SMB
+481,Kabir Verma,customer481@example.com,Germany,2026-03-20,Enterprise
+482,Kabir Khan,customer482@example.com,Singapore,2025-07-27,Mid-Market
+483,Arjun Singh,customer483@example.com,United States,2024-06-21,SMB
+484,Rohan Das,customer484@example.com,Australia,2025-11-23,Startup
+485,Arjun Rao,customer485@example.com,Singapore,2025-12-06,Mid-Market
+486,Arjun Rao,customer486@example.com,United States,2024-08-15,Mid-Market
+487,Mira Rao,customer487@example.com,United Kingdom,2026-05-25,SMB
+488,Sara Iyer,customer488@example.com,United States,2024-07-11,SMB
+489,Mira Kapoor,customer489@example.com,Singapore,2025-10-07,Mid-Market
+490,Tara Verma,customer490@example.com,Singapore,2026-06-29,Mid-Market
+491,Meera Singh,customer491@example.com,India,2025-08-29,Mid-Market
+492,Diya Verma,customer492@example.com,United States,2025-07-23,SMB
+493,Meera Sharma,customer493@example.com,Canada,2026-07-15,SMB
+494,Arjun Kapoor,customer494@example.com,Singapore,2024-04-25,SMB
+495,Diya Singh,customer495@example.com,United States,2026-05-09,Mid-Market
+496,Tara Patel,customer496@example.com,Canada,2026-05-18,Startup
+497,Kiara Sharma,customer497@example.com,Singapore,2026-06-01,SMB
+498,Dev Kapoor,customer498@example.com,Australia,2024-06-28,Mid-Market
+499,Kiara Sharma,customer499@example.com,Germany,2025-02-28,SMB
+500,Dev Khan,customer500@example.com,India,2024-09-03,SMB
